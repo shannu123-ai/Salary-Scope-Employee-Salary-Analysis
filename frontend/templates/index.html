@@ -1,0 +1,205 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SalaryScope | Employee Salary Analysis</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Salary<span>Scope</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a class="active" href="#overview">Dashboard</a>
+        <a href="#departments">Departments</a>
+        <a href="#designations">Designations</a>
+        <a href="#python-charts">Visualizations</a>
+        <a href="#employees">Employees</a>
+
+        <div class="sidebar-footer">
+            Employee Analytics<br>
+            FDE Project 2026
+        </div>
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header>
+            <div>
+                <p class="welcome">EMPLOYEE ANALYTICS</p>
+                <h1>Salary Dashboard</h1>
+                <p class="subtitle">
+                    Explore employee compensation and workforce insights.
+                </p>
+            </div>
+
+            <div class="profile">EA</div>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <h2>Overview</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Employees</p>
+                    <h2 id="totalEmployees">Loading...</h2>
+                    <span>Employees in dataset</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Average Salary</p>
+                    <h2 id="averageSalary">Loading...</h2>
+                    <span>Overall average</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Highest Salary</p>
+                    <h2 id="maximumSalary">Loading...</h2>
+                    <span>Maximum compensation</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Average Experience</p>
+                    <h2 id="averageExperience">Loading...</h2>
+                    <span>Years of experience</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DEPARTMENT CHART -->
+        <section id="departments">
+
+            <h2>Department Analysis</h2>
+
+            <div class="chart-card">
+                <canvas id="departmentChart"></canvas>
+            </div>
+
+        </section>
+
+
+        <!-- DESIGNATION CHART -->
+        <section id="designations">
+
+            <h2>Designation Analysis</h2>
+
+            <div class="chart-card">
+                <canvas id="designationChart"></canvas>
+            </div>
+
+        </section>
+
+
+        <!-- PYTHON VISUALIZATIONS -->
+        <section id="python-charts">
+
+            <h2>Advanced Data Visualizations</h2>
+
+            <p class="subtitle">
+                Statistical charts generated using Python, Matplotlib and Seaborn.
+            </p>
+
+            <div class="visual-grid">
+
+                <div class="visual-card">
+                    <h3>Average Salary by Department</h3>
+                    <img
+                        src="/visualizations/department_salary.png"
+                        alt="Average salary by department">
+                </div>
+
+                <div class="visual-card">
+                    <h3>Employee Salary Distribution</h3>
+                    <img
+                        src="/visualizations/salary_distribution.png"
+                        alt="Employee salary distribution">
+                </div>
+
+                <div class="visual-card">
+                    <h3>Experience vs Salary</h3>
+                    <img
+                        src="/visualizations/experience_salary.png"
+                        alt="Experience versus salary">
+                </div>
+
+                <div class="visual-card">
+                    <h3>Average Salary by Designation</h3>
+                    <img
+                        src="/visualizations/designation_salary.png"
+                        alt="Average salary by designation">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EMPLOYEE TABLE -->
+        <section id="employees">
+
+            <h2>Top Paid Employees</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search employee or department...">
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Designation</th>
+                            <th>Experience</th>
+                            <th>Salary</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employeeTable">
+                        <tr>
+                            <td colspan="6">Loading employee records...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            SalaryScope | Employee Salary Analysis | FDE Project 2026
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

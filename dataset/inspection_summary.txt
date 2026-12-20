@@ -1,0 +1,37 @@
+MISSING VALUES
+Employee_ID         0
+Name                0
+Age                 0
+Gender              0
+Department          0
+Job_Title           0
+Experience_Years    0
+Education_Level     0
+Location            0
+Salary              0
+
+DUPLICATE ROWS: 0
+DUPLICATE IDS: 0
+
+DEPARTMENTS
+Department
+Product        1724
+Engineering    1683
+Sales          1669
+Marketing      1669
+HR             1660
+Finance        1595
+
+JOB TITLES
+Job_Title
+Manager      3325
+Analyst      2799
+Executive    1921
+Engineer     1375
+Intern        580
+
+EDUCATION
+Education_Level
+Master      4930
+Bachelor    3381
+PhD         1689
